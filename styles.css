@@ -43,3 +43,159 @@ nav{display:flex;gap:32px}nav a,.footer>a:last-child{font-size:15px;font-weight:
 @media(max-width:700px){.container{width:calc(100% - 34px)}.topbar{height:76px}nav{display:none}.nav-cta{font-size:13px;padding:10px 13px}.brand-mark{width:38px;height:38px}.brand-type{font-size:15px}.hero{grid-template-columns:1fr;padding:48px 0 35px}.hero h1{font-size:65px}.hero-text{font-size:16px}.hero-visual{height:310px;margin-top:12px}.circle-one{width:310px;height:235px}.circle-two{width:265px;height:295px}.animal-one{font-size:88px;left:15%;top:24%}.animal-two{font-size:76px;right:15%;bottom:19%}.animal-three{font-size:55px;right:12%;top:7%}.animal-four{font-size:51px;left:12%;bottom:8%}.animal-five{font-size:42px}.note-one{right:0;top:12px}.note-two{left:0;bottom:27px}.section-intro{display:block}.section-intro>p{margin-top:12px}.calculator-section{padding:30px 0 55px}.calculator{grid-template-columns:1fr}.form-side{padding:27px 21px 20px}.result-side{min-height:550px;padding:27px 22px}.coverage-section{padding:30px 0 55px}.coverage-grid{grid-template-columns:repeat(2,1fr)}.method-section{grid-template-columns:1fr;gap:27px;padding:30px 23px;margin-bottom:45px}.footer{flex-wrap:wrap}.footer p{order:3;width:100%;margin:0}}
 @media(max-width:390px){.hero h1{font-size:55px}.field-grid{gap:9px}.form-side{padding-left:16px;padding-right:16px}.coverage-grid{gap:9px}.coverage-grid article{padding:15px 12px}.hero-tags{gap:10px;font-size:12px}}
 @media print{body{display:none!important}}
+
+
+/* Mobile viewport safety: prevent decorative and intrinsic-width elements
+   from expanding the document beyond the device viewport. */
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+body {
+  position: relative;
+}
+
+.container,
+.topbar,
+.hero,
+.calculator-section,
+.calculator,
+.coverage-section,
+.method-section,
+.footer {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.hero > *,
+.section-intro > *,
+.calculator > *,
+.method-section > * {
+  min-width: 0;
+}
+
+img,
+svg,
+video,
+canvas {
+  max-width: 100%;
+}
+
+@media (max-width: 700px) {
+  .container {
+    width: calc(100% - 34px);
+    max-width: 100%;
+  }
+
+  .topbar {
+    gap: 12px;
+  }
+
+  .brand {
+    min-width: 0;
+    flex-shrink: 1;
+  }
+
+  .brand-type {
+    min-width: 0;
+    white-space: nowrap;
+  }
+
+  .nav-cta {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+
+  .hero,
+  .calculator,
+  .section-intro,
+  .method-section,
+  .footer {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .hero h1,
+  .section-intro h2,
+  .coverage-section h2,
+  .method-copy h2 {
+    max-width: 100%;
+    overflow-wrap: break-word;
+  }
+
+  .hero-visual {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .calculator {
+    width: 100%;
+  }
+
+  .form-side,
+  .result-side {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .field-grid {
+    min-width: 0;
+  }
+
+  .field-grid > *,
+  .coverage-grid > * {
+    min-width: 0;
+  }
+
+  .step-heading {
+    min-width: 0;
+    flex-wrap: wrap;
+  }
+
+  .step-heading small {
+    margin-left: 39px;
+  }
+
+  .result-metrics,
+  .track-label {
+    min-width: 0;
+  }
+
+  .track-label span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 390px) {
+  .container {
+    width: calc(100% - 28px);
+  }
+
+  .topbar {
+    gap: 8px;
+  }
+
+  .brand {
+    gap: 8px;
+  }
+
+  .brand-type {
+    font-size: 13px;
+    letter-spacing: 1.4px;
+  }
+
+  .brand-type small {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .nav-cta {
+    padding: 9px 11px;
+    font-size: 12px;
+  }
+}
