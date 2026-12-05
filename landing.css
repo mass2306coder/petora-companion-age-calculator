@@ -204,3 +204,37 @@ html, body { width:100%; max-width:100%; overflow-x:clip; }
   .float-bird { right:0; }
   .float-heart { left:0; }
 }
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden !important;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+@media (max-width: 720px) {
+    body {
+        position: relative;
+        overflow-x: hidden !important;
+    }
+
+    img,
+    svg,
+    video {
+        max-width: 100%;
+    }
+
+    .hero,
+    .hero-art,
+    .container,
+    main,
+    section {
+        max-width: 100%;
+    }
+}
