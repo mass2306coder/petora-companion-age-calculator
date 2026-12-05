@@ -130,44 +130,6 @@ python -m http.server 8000
 
 Then visit `http://localhost:8000` in your browser.
 
-## 🌐 Publish with GitHub Pages
-
-This repository is configured for a project site owned by **`mass2306coder`**.
-
-1. Keep `index.html` and the other project files in the repository root.
-2. Open **Settings → Pages**.
-3. Under **Build and deployment**, select **Deploy from a branch**.
-4. Choose the `main` branch and `/(root)`, then save.
-5. After the Pages deployment succeeds, the landing page will be available at:
-
-   **[https://mass2306coder.github.io/petora-companion-age-calculator/](https://mass2306coder.github.io/petora-companion-age-calculator/)**
-
-   Open the calculator directly at:
-
-   **[https://mass2306coder.github.io/petora-companion-age-calculator/calculator.html](https://mass2306coder.github.io/petora-companion-age-calculator/calculator.html)**
-
-No separate paid domain or application server is required for this static project.
-
-## 🗂️ Project structure
-
-```text
-petora-companion-age-calculator/
-├── index.html          # PETORA introduction / landing page
-├── landing.css         # Landing page styling
-├── calculator.html     # Interactive companion age calculator
-├── styles.css          # Calculator styling
-├── script.js           # Validation and calculator logic
-├── species-data.js     # Species catalogue and lifespan references
-├── DATA-SOURCES.md     # Source notes and methodology
-├── README.md
-├── LICENSE
-└── assets/
-    ├── petora-readme-banner.jpg   # README banner (add when uploading assets)
-    ├── petora-social-preview.jpg  # Optional GitHub social preview
-    ├── masha.jpg                  # Optional Masha profile photo
-    └── nithish.jpg                # Optional Nithish profile photo
-```
-
 ## 👩‍💻 Project contributors
 
 <table>
