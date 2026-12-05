@@ -177,7 +177,7 @@ petora-companion-age-calculator/
         <img src="https://github.com/mass2306coder.png" width="112" height="112" alt="Masha's GitHub profile picture">
         <br><strong>Masha</strong>
       </a>
-      <br><strong>First contributor</strong>
+      <br><strong>Project Contributor</strong>
       <br>Bioinformatics · Computational Biology · Comparative Genomics
       <br><a href="https://github.com/mass2306coder">@mass2306coder</a>
     </td>
@@ -186,21 +186,12 @@ petora-companion-age-calculator/
         <img src="https://github.com/nith2003m.png" width="112" height="112" alt="Nithish's GitHub profile picture">
         <br><strong>Nithish</strong>
       </a>
-      <br><strong>Second contributor</strong>
+      <br><strong>Project Contributor</strong>
       <br>Bioinformatics · Computational Workflows · Development
       <br><a href="https://github.com/nith2003m">@nith2003m</a>
     </td>
   </tr>
 </table>
-
-### Contributor photographs
-
-The landing page can use optional contributor photographs. Add square JPEG images to `assets/` with these exact names:
-
-- `masha.jpg` — Masha's photograph
-- `nithish.jpg` — Nithish's photograph
-
-Until those files are added, the contributor cards use their initials as a fallback.
 
 ## 🔒 Privacy
 
